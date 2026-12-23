@@ -18,29 +18,21 @@ final class Targets
 {
     /**
      * The noodles instance.
-     *
-     * @var     Targets     $instance
      */
     private static Targets $instance;
 
     /**
      * The activation.
-     *
-     * @var     bool    $active
      */
     public readonly bool $active;
 
     /**
      * The API URL.
-     *
-     * @var     string  $api
      */
     public readonly string $api;
 
     /**
      * Use local image.
-     *
-     * @var     bool    $local
      */
     public readonly bool $local;
 
@@ -57,16 +49,18 @@ final class Targets
     protected function __construct()
     {
         // try to read main settings
-        $active = $api = $local = null;
+        $active = null;
+        $api = null;
+        $local = null;
         $s      = My::settings();
         $active = $s->get('active');
         $api    = $s->get('api');
         $local  = $s->get('local');
 
         // set main settings
-        $this->active = is_bool($active) ? $active : false;
+        $this->active = is_bool($active) && $active;
         $this->api    = is_string($api) ? $api : 'https://www.gravatar.com/';
-        $this->local  = is_bool($local) ? $local : false;
+        $this->local  = is_bool($local) && $local;
 
         // add noodles
         App::behavior()->callBehavior('TargetsConstruct', $this);
