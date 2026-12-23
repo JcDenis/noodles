@@ -1,3 +1,9 @@
+noodles 1.7 - 2026.12.23
+===========================================================
+* [security] Get avatars in HTTPS, saved settings are converted (#3)
+* [docs] Update user guide and help: avatars API, local avatar, labels (#2)
+* [refactor] Apply Rector suggestions
+
 noodles 1.6 - 2026.11.14
 ===========================================================
 * [fix] PHP targets ignored the avatars API setting
