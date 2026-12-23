@@ -65,7 +65,7 @@ final class Targets
 
         // set main settings
         $this->active = is_bool($active) ? $active : false;
-        $this->api    = is_string($api) ? $api : 'http://www.gravatar.com/';
+        $this->api    = is_string($api) ? $api : 'https://www.gravatar.com/';
         $this->local  = is_bool($local) ? $local : false;
 
         // add noodles

@@ -19,8 +19,8 @@ class Combo
     public static function api(): array
     {
         return [
-            'gravatar'   => 'http://www.gravatar.com/',
-            'libravatar' => 'http://cdn.libravatar.org/',
+            'gravatar'   => 'https://www.gravatar.com/',
+            'libravatar' => 'https://seccdn.libravatar.org/',
         ];
     }
 
