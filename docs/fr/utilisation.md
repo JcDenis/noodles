@@ -20,7 +20,7 @@ Noodles retrouve l'adresse e-mail de l'auteur ou du commentateur et affiche son 
 Ouvrez le menu « Plugins », puis « Noodles ».
 Le menu est réservé aux administrateurs et aux utilisateurs qui peuvent « gérer toutes les entrées et commentaires ».
 
-La page contient deux blocs : « Réglages » pour le fonctionnement général, et « Behaviors » (les endroits où afficher des avatars).
+La page contient deux blocs : « Réglages » pour le fonctionnement général, et « Comportements » (les endroits où afficher des avatars).
 
 ## Activer Noodles
 
@@ -39,7 +39,7 @@ La page affiche un message de confirmation, en anglais : « Configuration succes
 
 ## Choisir les endroits
 
-Le bloc « Behaviors » liste les endroits où Noodles peut ajouter un avatar.
+Le bloc « Comportements » liste les endroits où Noodles peut ajouter un avatar.
 Cochez la case de chaque endroit voulu.
 
 ![Les endroits où afficher des avatars](img/comportements.png)
@@ -69,7 +69,7 @@ Ils utilisent l'adresse e-mail de l'auteur du billet et celle que le commentateu
 
 ## Régler la taille, l'évaluation et le style
 
-Chaque ligne du bloc « Behaviors » a ses propres réglages.
+Chaque ligne du bloc « Comportements » a ses propres réglages.
 
 * **Taille** : de 16 à 256 pixels.
 * **Évaluation** : le niveau de public de l'image demandé à Gravatar : G (tous publics), PG, R ou X. Le choix « G » est le plus prudent.
@@ -106,11 +106,12 @@ Le réglage « Avatar par défaut » en décide :
 
 Le lien « Voir l'avatar local par défaut » sous les réglages ouvre l'image qui sera utilisée.
 
-Pour utiliser votre propre image, envoyez un fichier nommé `default-avatar.png` à la racine de votre médiathèque (le dossier principal, pas un sous-dossier), ou dans le dossier `img` du thème.
-Noodles cherche d'abord dans le dossier `img` du thème, puis à la racine de la médiathèque, puis utilise l'image fournie avec le plugin.
+Pour utiliser votre propre image, envoyez un fichier nommé `default-avatar.png` dans le dossier `img` de votre médiathèque, à sa racine, ou dans le dossier `img` du thème.
+Noodles cherche d'abord dans le dossier `img` du thème, puis dans le dossier `img` de la médiathèque, puis à sa racine, puis utilise l'image fournie avec le plugin.
 
 ## Ce qu'il faut savoir
 
 * Les images viennent d'un service extérieur. L'adresse e-mail n'est pas envoyée en clair : le blog envoie une empreinte, c'est-à-dire un code calculé à partir de l'adresse.
-* Pour « Entrées » et « Commentaires », les images viennent toujours de Gravatar, même si vous choisissez « libravatar ». Le choix de l'API ne concerne que les autres lignes.
+* Le choix de l'API vaut pour toutes les lignes, y compris « Entrées » et « Commentaires ».
+* Les images sont demandées en `https://`, même si votre blog est en `http://`.
 * Chaque blog a ses propres réglages.
